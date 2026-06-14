@@ -1,0 +1,442 @@
+{
+  "common": {
+    "auto": "Automatische Erkennung",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "reset": "Zurücksetzen",
+    "close": "Schließen",
+    "dismiss": "Schließen",
+    "unknown": "Unbekannt"
+  },
+  "conversationSettings": {
+    "tooltip": "Konversationseinstellungen",
+    "title": "Konversationseinstellungen",
+    "historyLength": "Maximale Verlaufslänge",
+    "historyHint": "Niedrigere Werte verbessern die Leistung. Höhere Werte behalten mehr Verlauf.",
+    "stats": "Aktuelle Statistiken",
+    "totalQueries": "Gesamtzahl der Abfragen",
+    "totalPhenotypes": "Gesammelte Phänotypen",
+    "storageUsed": "Verwendeter Speicher",
+    "clearAll": "Alles löschen",
+    "close": "Schließen",
+    "confirmClearTitle": "Alle Daten löschen?",
+    "confirmClearMessage": "Dies wird den gesamten Konversationsverlauf und alle gesammelten Phänotypen dauerhaft löschen. Diese Aktion kann nicht rückgängig gemacht werden."
+  },
+  "home": {
+    "logoAlt": "Phentrieve Logo - Klicken zum Zurücksetzen",
+    "resetAriaLabel": "Konversation zurücksetzen",
+    "resetTitle": "Anwendung zurücksetzen?",
+    "resetMessage": "Dies wird den gesamten Konversationsverlauf und alle gesammelten Phänotypen löschen. Ihre Haftungsausschluss-Bestätigung bleibt erhalten.",
+    "resetConfirm": "Zurücksetzen"
+  },
+  "models": {
+    "biolord": "BioLORD 2023-M"
+  },
+  "app": {
+    "footer": {
+      "disclaimer": "Haftungsausschluss",
+      "disclaimerTooltip": "Wichtige Informationen zum Haftungsausschluss und zur Nutzung anzeigen",
+      "disclaimerAcknowledgedTooltip": "Bestätigt am {date}",
+      "tutorial": "Tutorial",
+      "tutorialTooltip": "Geführte Tour durch Phentrieve starten",
+      "faq": "FAQ",
+      "faqTooltip": "Häufig gestellte Fragen anzeigen",
+      "logs": "Protokolle",
+      "logsTooltip": "Anwendungsprotokolle und Debug-Informationen anzeigen",
+      "copyright": "© {year} Phentrieve",
+      "githubTooltip": "Quellcode auf GitHub anzeigen",
+      "docsTooltip": "Projektdokumentation ansehen",
+      "licenseTooltip": "Projektlizenz ansehen",
+      "homeTooltip": "Zur Startseite"
+    }
+  },
+  "disclaimerDialog": {
+    "title": "Forschungsnutzungs-Haftungsausschluss",
+    "mainHeader": "Phentrieve ist nur für Forschungs- und Informationszwecke bestimmt.",
+    "description": "Dieses Tool wurde entwickelt, um klinischen Text in standardisierte Human Phenotype Ontology (HPO) Begriffe zu übersetzen und somit Forschung und Wissensfindung zu unterstützen.",
+    "limitationsTitle": "Wichtige Einschränkungen:",
+    "limitations": {
+      "item1": "Phentrieve ist <strong class=\"error--text\">KEIN</strong> klinisches Diagnosewerkzeug und sollte professionellen medizinischen Rat, Diagnose oder Behandlung nicht ersetzen.",
+      "item2": "Die KI-Modelle und HPO-Zuordnungen können Ungenauigkeiten, Fehler oder Einschränkungen enthalten.",
+      "item3": "Ergebnisse sollten von qualifizierten medizinischen Fachkräften überprüft werden, bevor sie in einem klinischen Kontext verwendet werden.",
+      "item4": "Das Tool begründet kein Arzt-Patienten-Verhältnis und ist kein Ersatz für die Konsultation von Gesundheitsdienstleistern."
+    },
+    "responsibilityTitle": "Benutzerverantwortung:",
+    "responsibilityText": "Durch die Nutzung von Phentrieve bestätigen Sie, dass Sie diese Einschränkungen verstehen und die volle Verantwortung dafür übernehmen, wie Sie die von diesem Tool bereitgestellten Informationen interpretieren und verwenden.",
+    "acceptButton": "Ich verstehe und stimme zu"
+  },
+  "queryInterface": {
+    "title": "Phentrieve",
+    "subtitle": "HPO-Term-Mapping für klinische Phänotyp-Beschreibungen",
+    "welcomeText": "Phentrieve ist ein KI-gestütztes Tool, das klinischen Text präzise standardisierten Human Phenotype Ontology (HPO)-Begriffen zuordnet und so die Phänotyp-Annotation für Forschung und Diagnostik optimiert.",
+    "queryModeLabel": "Abfragemodus",
+    "documentModeLabel": "Dokumentenmodus",
+    "modeSwitch": {
+      "autoFullTextNotice": "Fuer laengere klinische Texte wurde automatisch zu Volltext gewechselt"
+    },
+    "inputLabel": "Klinische Textbeschreibung eingeben",
+    "examples": {
+      "title": "Beispiele",
+      "loadExample": "Beispiel laden",
+      "example1": "Der Patient präsentiert sich mit Kleinwuchs, wiederkehrenden Frakturen und blauen Skleren, was auf Osteogenesis imperfecta hindeutet.",
+      "example2": "Das Kind zeigt Gesichtsdysmorphien mit Hypertelorismus, abfallenden Lidfalten und tief ansetzenden Ohren, zusammen mit angeborenen Herzfehlern und Entwicklungsverzögerung."
+    },
+    "formLabel": "Patienteninformationen (Optional)",
+    "idLabel": "Patienten-ID",
+    "sexLabel": "Geschlecht",
+    "dobLabel": "Geburtsdatum",
+    "sexOptions": {
+      "male": "Männlich",
+      "female": "Weiblich",
+      "other": "Andere",
+      "unknown": "Unbekannt"
+    },
+    "analyzeButton": "Text analysieren",
+    "clearButton": "Löschen",
+    "copyButton": "HPO-Begriffe kopieren",
+    "exportButton": "Als Phenopacket exportieren",
+    "processingMessage": "Verarbeitung...",
+    "noInputError": "Bitte geben Sie einen Text zur Analyse ein",
+    "copySuccess": "HPO-Begriffe in die Zwischenablage kopiert",
+    "exportSuccess": "Phenopacket in die Zwischenablage exportiert",
+    "error": "Fehler: {message}",
+    "piiReview": {
+      "title": "Moegliche Kennungen erkannt",
+      "description": "Phentrieve hat vor dem Absenden dieses Textes moegliche Kennungen gefunden.",
+      "willRedact": "Wird lokal geschwaerzt",
+      "needsReview": "Muss geprueft werden",
+      "overrideNotice": "Kennungen mit hoher Konfidenz werden vor dem Absenden lokal geschwaerzt. Andere moegliche Kennungen koennen verbleiben, wenn Sie fortfahren.",
+      "safetyAid": "Dies ist eine Sicherheitshilfe und kann nicht garantieren, dass alle personenbezogenen Daten erkannt werden oder der Text de-identifiziert ist.",
+      "cancel": "Text pruefen",
+      "redact": "Im Text schwaerzen",
+      "continue": "Mit lokaler Schwaerzung fortfahren",
+      "categories": {
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "url": "URL",
+        "ip_address": "IP-Adresse",
+        "date": "Datum",
+        "dob": "Geburtsdatum",
+        "medical_record": "Krankenaktennummer",
+        "accession_id": "Zugangs-ID",
+        "sample_id": "Proben-ID",
+        "national_identifier": "Nationale Kennung",
+        "address": "Adresse",
+        "person_name": "Name",
+        "location": "Ort",
+        "organization": "Organisation"
+      }
+    },
+    "phenotypeCollection": {
+      "title": "HPO-Sammlung",
+      "close": "HPO-Sammlungsbereich schließen",
+      "count": "{count} Phänotyp(en) gesammelt",
+      "empty": "Noch keine Phänotypen gesammelt",
+      "instructions": "Klicken Sie auf die Schaltfläche neben einem HPO-Begriff, um ihn zu Ihrer Sammlung hinzuzufügen",
+      "subjectInfoHeader": "Personeninformationen (Optional)",
+      "subjectId": "Personen-ID",
+      "sex": "Geschlecht",
+      "dateOfBirth": "Geburtsdatum",
+      "exportPhenopacket": "Als Phenopacket exportieren (JSON)",
+      "exportText": "Als Text exportieren",
+      "exportError": "Fehler beim Exportieren des Phenopackets. Details in der Konsole.",
+      "clear": "Sammlung leeren",
+      "assertionToggle": "Aussagestatus umschalten",
+      "assertionStatus": {
+        "affirmed": "Bestätigt",
+        "present": "Vorhanden",
+        "absent": "Nicht vorhanden",
+        "negated": "Verneint",
+        "unknown": "Unbekannt"
+      },
+      "aria": {
+        "openPanel": "HPO-Sammlung öffnen",
+        "panel": "Phänotyp-Sammlung",
+        "toggleAssertion": "Aussagestatus für {label} ({id}) umschalten",
+        "removeItem": "{label} ({id}) aus Sammlung entfernen",
+        "subjectId": "Subjekt-ID für Phenopacket eingeben",
+        "sex": "Geschlecht des Subjekts für Phenopacket auswählen",
+        "dateOfBirth": "Geburtsdatum des Subjekts für Phenopacket eingeben",
+        "exportPhenopacket": "Gesammelte Phänotypen als Phenopacket-JSON exportieren"
+      }
+    },
+    "advancedOptions": {
+      "title": "Erweiterte Optionen",
+      "embeddingModel": "Embedding-Modell",
+      "similarityThreshold": "Ähnlichkeitsschwelle",
+      "includeDetails": "Details einbeziehen",
+      "language": "Sprache",
+      "processingModeTitle": "Verarbeitungsmodus",
+      "processingModeLabel": "Verarbeitungsmodus",
+      "modeAutomatic": "Automatisch (nach Textlänge)",
+      "modeQuery": "Abfragemodus (kurzer Text)",
+      "modeTextProcess": "Textverarbeitungsmodus (Dokument)",
+      "textProcessingTitle": "Textverarbeitungseinstellungen",
+      "extractionBackend": "Extraktions-Backend",
+      "standardExtraction": "Standardextraktion",
+      "llmExtraction": "LLM-Extraktion",
+      "llmModel": "LLM-Modell",
+      "llmMode": "LLM-Modus",
+      "llmModes": {
+        "twoPhase": "Zweistufige Extraktion"
+      },
+      "llmDisclosure": "Die LLM-Extraktion kann eingegebenen Text mit einem vom Betreiber konfigurierten externen KI-Anbieter verarbeiten. Verwenden Sie nur Forschungstext; geben Sie keine direkt identifizierenden Informationen ein.",
+      "chunkingStrategy": "Aufteilungsstrategie",
+      "windowSize": "Fenstergröße (Tokens)",
+      "stepSize": "Schrittgröße",
+      "chunkThreshold": "Abrufschwelle für Textabschnitte",
+      "aggConfidence": "Konfidenz für aggregierte Begriffe",
+      "detectAssertions": "Aussagen erkennen",
+      "splitThreshold": "Aufspaltungsschwelle",
+      "minSegmentLength": "Min. Segmentlänge",
+      "numResultsPerChunk": "Ergebnisse pro Textabschnitt",
+      "topTermPerChunk": "Nur den besten HPO-Begriff pro Textabschnitt behalten",
+      "strategies": {
+        "sliding_window_punct_cleaned": "Gleitendes Fenster + Interpunktion + Bereiniger",
+        "sliding_window_punct_conj_cleaned": "Gleitendes Fenster + Interpunktion + Konjunktionen + Bereiniger"
+      }
+    },
+    "tooltips": {
+      "advancedOptions": "Erweiterte Sucheinstellungen konfigurieren",
+      "phenotypeCollection": "Gesammelte Phänotypen anzeigen und verwalten",
+      "embeddingModel": "KI-Modell für die Texteinbettung auswählen",
+      "similarityThreshold": "Minimale Ähnlichkeitsbewertung für Ergebnisse festlegen",
+      "includeDetails": "HPO-Begriff-Definitionen und Synonyme in Suchergebnissen einbeziehen (begrenzt auf 20 Ergebnisse für bessere Leistung)",
+      "language": "Wählen Sie die Sprache für die Verarbeitung und Negationserkennung",
+      "subjectId": "Geben Sie eine Kennung für den Patienten ein",
+      "sex": "Wählen Sie das biologische Geschlecht des Patienten",
+      "dateOfBirth": "Geben Sie das Geburtsdatum des Patienten ein"
+    },
+    "accessibility": {
+      "textProcessInputLabel": "Eingabefeld für klinische Dokumente zur Textverarbeitung",
+      "textProcessInputDescription": "Längeren klinischen Text zur Dokumentenverarbeitung eingeben.",
+      "queryInputLabel": "Eingabefeld für klinischen Text",
+      "queryInputDescription": "Klinischen Text eingeben, um nach HPO-Begriffen zu suchen.",
+      "processingInProgress": "Verarbeitung läuft.",
+      "searchInProgress": "Suche läuft.",
+      "openAdvancedOptions": "Erweiterte Optionen öffnen",
+      "closeAdvancedOptions": "Erweiterte Optionen schließen",
+      "searchButton": "HPO-Begriffe suchen",
+      "userInput": "Benutzereingabe",
+      "response": "Phentrieve-Antwort",
+      "advancedOptionsRegion": "Erweiterte Suchoptionen",
+      "selectEmbeddingModel": "Einbettungsmodell auswählen",
+      "embeddingModelDescription": "Wählen Sie das Modell für die Texteinbettung. Aktuell ausgewählt: {selectedModel}",
+      "similarityThresholdSlider": "Schieberegler für Ähnlichkeitsschwelle",
+      "similarityThresholdDescription": "Mindest-Ähnlichkeitsschwelle anpassen. Aktueller Wert: {similarityThreshold}",
+      "selectQueryLanguage": "Abfragesprache auswählen",
+      "queryLanguageDescription": "Sprache für die Abfrageverarbeitung auswählen. Aktuell ausgewählt: {selectedLanguage}",
+      "includeDetailsSwitch": "HPO-Begriff-Definitionen und Synonyme einschließen"
+    }
+  },
+  "annotatedDocumentPane": {
+    "actions": {
+      "inspect": "Pruefen",
+      "addToCase": "Zum Fall hinzufuegen",
+      "changeTerm": "Begriff aendern",
+      "removeAnnotation": "Annotation entfernen"
+    }
+  },
+  "resultsDisplay": {
+    "title": "Extrahierte HPO-Begriffe",
+    "termCountLabel": "{count} Begriffe gefunden",
+    "noResultsMessage": "Keine HPO-Begriffe identifiziert. Versuchen Sie einen anderen Text oder überprüfen Sie Ihre Eingabe.",
+    "termIdHeader": "HPO-ID",
+    "termNameHeader": "Begriffsname",
+    "confidenceHeader": "Konfidenz",
+    "actionsHeader": "Aktionen",
+    "removeTermTooltip": "Diesen Begriff entfernen",
+    "confidenceTooltip": "Konfidenzwert: {score}",
+    "viewTermLink": "Auf HPO-Website anzeigen",
+    "modelLabel": "Modell",
+    "languageLabel": "Sprache",
+    "assertionLabel": "Aussage",
+    "negated": "Negiert",
+    "affirmed": "Bejaht",
+    "unknown": "Unbekannt",
+    "similarityLabel": "Ähnlichkeitswert",
+    "confidenceLabel": "Konfidenzwert",
+    "cosineSimilarity": "Kosinus-Ähnlichkeit",
+    "rangeExplanation": "{min} (keine Ähnlichkeit) bis {max} (perfekte Übereinstimmung)",
+    "noMatch": "Keine Übereinstimmung",
+    "perfectMatch": "Perfekte Übereinstimmung",
+    "scoreNote": "Repräsentiert semantische Ähnlichkeit im Vektorraum",
+    "quality": {
+      "excellent": "Ausgezeichnete Übereinstimmung",
+      "high": "Hohe Übereinstimmung",
+      "moderate": "Mittlere Übereinstimmung",
+      "low": "Geringe Übereinstimmung",
+      "poor": "Schlechte Übereinstimmung"
+    },
+    "noTermsFound": "Keine HPO-Begriffe gefunden, die Ihrer Anfrage mit dem aktuellen Schwellenwert entsprechen. Versuchen Sie, den Ähnlichkeitsschwellenwert zu senken oder Ihre Anfrage umzuformulieren.",
+    "defaultError": "Bei der Verarbeitung Ihrer Anfrage ist ein Fehler aufgetreten.",
+    "addToCollectionTooltip": "{id} zur Sammlung hinzufügen",
+    "alreadyInCollectionTooltip": "{id} bereits in Sammlung",
+    "confidenceScoreTooltip": "Konfidenzwert: {score}",
+    "sourceChunksTooltip": "In {count} Textabschnitten gefunden",
+    "maxScoreTooltip": "Höchste Konfidenz: {score}",
+    "topEvidenceTooltip": "Beste Evidenz in Abschnitt #{id}",
+    "addToCollectionAriaLabel": "{label} ({id}) zur Sammlung hinzufügen",
+    "alreadyInCollectionAriaLabel": "HPO-Begriff {id} ({label}) ist in der Sammlung",
+    "showDetails": "Details anzeigen",
+    "hideDetails": "Details ausblenden",
+    "definitionLabel": "Definition",
+    "synonymsLabel": "Synonyme",
+    "textProcess": {
+      "title": "Verarbeitete Textanalyse",
+      "chunksTitle": "Verarbeitete Textabschnitte & HPO-Begriffe pro Abschnitt",
+      "aggregatedTitle": "Aggregierte Dokumentphänotypen",
+      "chunksLabel": "Abschnitte",
+      "strategyLabel": "Strategie",
+      "chunkLabel": "Abschnitt",
+      "chunkHPOTerms": "In diesem Abschnitt identifizierte HPO-Begriffe:",
+      "noChunkHPOTerms": "Für diesen Abschnitt wurden keine HPO-Begriffe identifiziert.",
+      "hpoInChunkTitle": "In diesem Abschnitt gefundene HPO-Begriffe:",
+      "noChunkHPOTermsMatched": "Für diesen Abschnitt hat kein HPO-Begriff den Abrufschwellenwert erreicht.",
+      "avgConfidenceTooltip": "Durchschnittlicher Konfidenzwert aus allen Evidenzabschnitten",
+      "maxScoreTooltip": "Höchster Wert aus einem Abschnitt",
+      "evidenceFromChunksShort": "Abschnitte:",
+      "hitsText": "Treffer",
+      "evidenceCountTooltip": "Anzahl der Abschnitte, die Evidenz liefern",
+      "evidenceTooltip": "Quellenabschnitte. Klicken Sie, um den besten Evidenzabschnitt zu sehen.",
+      "confidenceTooltip": "Durchschnittlicher Konfidenzwert aus allen Evidenzabschnitten",
+      "sourceChunks": "Quellenabschnitte",
+      "topEvidence": "Beste Evidenz",
+      "llmLimitedNotice": "Eingeschränkte Demo-Version: {quotaLimit} LLM-Analysen pro Tag.",
+      "noChunksProcessed": "Es wurden keine Textabschnitte verarbeitet.",
+      "noAggregatedTerms": "Keine aggregierten HPO-Begriffe gefunden.",
+      "strategyUnknown": "Unbekannte Strategie",
+      "assertionDetail": "Bestimmungsmethode:",
+      "finalStatus": "Endgültiger Status:"
+    }
+  },
+  "logViewer": {
+    "title": "Anwendungsprotokolle",
+    "clearLogsButton": "Protokolle löschen",
+    "closeButton": "Schließen",
+    "emptyLogsMessage": "Keine Protokolle zum Anzeigen",
+    "searchPlaceholder": "Protokolle durchsuchen",
+    "logLevels": "Protokollebenen",
+    "timestamp": "Zeitstempel",
+    "level": "Stufe",
+    "message": "Nachricht",
+    "details": "Details",
+    "stats": {
+      "received": "Empfangen",
+      "dropped": "Verworfen",
+      "memory": "Speicher"
+    },
+    "config": {
+      "title": "Protokollierungskonfiguration",
+      "description": "Legen Sie die maximale Anzahl der im Speicher zu behaltenden Protokolleinträge fest. Ältere Protokolle werden automatisch gelöscht (FIFO).",
+      "cancel": "Abbrechen",
+      "save": "Speichern"
+    }
+  },
+  "languageSwitcher": {
+    "label": "Sprache"
+  },
+  "errors": {
+    "api": {
+      "unknown": "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es erneut.",
+      "network": "Es konnte keine Verbindung zum Server hergestellt werden. Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.",
+      "clientSide": "Beim {context} ist ein Fehler aufgetreten.",
+      "badRequest": "Ihre Anfrage war ungültig. Bitte überprüfen Sie die Eingabe und versuchen Sie es erneut. (Status: {status})",
+      "badRequestModel": "Das in Ihrer Anfrage angegebene Modell ist ungültig oder wird nicht unterstützt. (Status: {status})",
+      "unauthorized": "Sie sind nicht berechtigt, diese Aktion durchzuführen. (Status: {status})",
+      "forbidden": "Sie haben keine Berechtigung, auf diese Ressource zuzugreifen. (Status: {status})",
+      "notFound": "Die angeforderte Ressource konnte nicht gefunden werden. (Status: {status})",
+      "notFoundModel": "Das angeforderte Modell konnte auf dem Server nicht gefunden werden. (Status: {status})",
+      "serverError": "Ein Serverfehler ist aufgetreten. Bitte versuchen Sie es später erneut. (Status: {status})",
+      "serviceUnavailable": "Der Dienst ist vorübergehend nicht verfügbar. Bitte versuchen Sie es später erneut. (Status: {status})",
+      "llmQuotaExceeded": "Das LLM-Limit für den heutigen Volltext ist erreicht."
+    }
+  },
+  "tutorial": {
+    "step1": {
+      "title": "Willkommen bei Phentrieve",
+      "content": "Dies ist Ihr Ausgangspunkt für die Zuordnung klinischer Texte zu HPO-Begriffen. Lassen Sie uns einen kurzen Überblick über die wichtigsten Funktionen geben!"
+    },
+    "step2": {
+      "title": "Klinischen Text eingeben",
+      "content": "Geben Sie hier Ihre klinische Beschreibung ein oder fügen Sie sie ein. Sie können Patientensymptome, Phänotypen oder medizinische Beobachtungen beschreiben, die Sie HPO-Begriffen zuordnen möchten."
+    },
+    "step3": {
+      "title": "Nach HPO-Begriffen suchen",
+      "content": "Klicken Sie auf diese Schaltfläche, um die KI-gestützte Analyse zu starten. Phentrieve verarbeitet Ihren Text und findet die relevantesten HPO-Begriffe."
+    },
+    "step4": {
+      "title": "Ergebnisse überprüfen",
+      "content": "Ihre Suchergebnisse erscheinen hier, nach Relevanz sortiert. Jedes Ergebnis zeigt den HPO-Begriff, seine Definition und den Konfidenzwert."
+    },
+    "step5": {
+      "title": "Erweiterte Optionen",
+      "content": "Erweitern Sie diesen Bereich, um auf erweiterte Suchparameter wie Modellauswahl, Ergebnislimits und Neurangierungsoptionen zuzugreifen."
+    },
+    "step6": {
+      "title": "Begriffe sammeln",
+      "content": "Fügen Sie interessante HPO-Begriffe zu Ihrer Sammlung hinzu, indem Sie auf die Schaltfläche 'Zur Sammlung hinzufügen' klicken. Sie können sie später überprüfen und exportieren."
+    },
+    "step7": {
+      "title": "Ihre Sammlung",
+      "content": "Sehen, verwalten und exportieren Sie hier Ihre gesammelten HPO-Begriffe. Sie können sie als Text oder im strukturierten Phenopacket-JSON-Format exportieren."
+    },
+    "step8": {
+      "title": "Hilfe & Ressourcen",
+      "content": "Greifen Sie über die Links in der Fußzeile auf Dokumentation, FAQs und zusätzliche Ressourcen zu. Sie können auch Protokolle für Debugging-Zwecke einsehen."
+    },
+    "navigation": {
+      "next": "Weiter",
+      "previous": "Zurück",
+      "skip": "Tour überspringen",
+      "finish": "Tour beenden"
+    },
+    "tooltips": {
+      "startTour": "Geführte Tour starten",
+      "restartTour": "Tour neu starten"
+    }
+  },
+  "faq": {
+    "backToHome": "Zurück zur Startseite",
+    "pageTitle": "Häufig gestellte Fragen",
+    "searchPlaceholder": "Durchsuche {count} Fragen",
+    "categories": {
+      "general": {
+        "title": "Allgemeine Informationen",
+        "questions": {
+          "whatIsPhentrieve": {
+            "question": "Was ist Phentrieve?",
+            "answer": "<p>Phentrieve ist ein fortschrittliches KI-gestütztes Tool, das klinische Beschreibungen automatisch in standardisierte Human Phenotype Ontology (HPO) Begriffe überträgt. Es optimiert den Prozess der Phänotyp-Annotation für Forschung und klinische Diagnostik, macht ihn schneller und genauer.</p><p>Hauptfunktionen umfassen:</p><ul><li>Automatische Zuordnung von klinischem Text zu HPO-Begriffen</li><li>Hohe Genauigkeit durch modernste KI-Modelle</li><li>Unterstützung für mehrere Sprachen</li><li>Benutzerfreundliche Oberfläche</li></ul>"
+          },
+          "howItWorks": {
+            "question": "Wie funktioniert Phentrieve?",
+            "answer": "<p>Phentrieve verwendet eine anspruchsvolle Pipeline von KI-Modellen und Algorithmen zur Verarbeitung klinischer Texte:</p><ol><li><strong>Textanalyse:</strong> Das System analysiert den Eingabetext mithilfe spezialisierter biomedizinischer Sprachmodelle</li><li><strong>Begriffsabgleich:</strong> Es identifiziert potenzielle HPO-Begriffe durch semantische Suche und kontextbewusste Zuordnung</li><li><strong>Ranking:</strong> Die Treffer werden nach Relevanz geordnet</li><li><strong>Ergebnisse:</strong> Die relevantesten HPO-Begriffe werden dem Benutzer präsentiert</li></ol><p>Dieser Prozess gewährleistet hochwertige Übereinstimmungen bei gleichzeitiger Effizienz.</p>"
+          },
+          "whoCanUse": {
+            "question": "Wer kann Phentrieve nutzen?",
+            "answer": "<p><strong>Phentrieve ist ausschließlich für Forschungs- und Informationszwecke bestimmt.</strong> Es ist KEIN klinisches Diagnosewerkzeug.</p><p>Entwickelt für:</p><ul><li><strong>Forscher:</strong> Standardisierung von Phänotypbeschreibungen in Forschungsstudien</li><li><strong>Klinische Genetiker:</strong> Forschungsphänotypisierung und Literaturrecherche (NICHT für Patientendiagnose)</li><li><strong>Bioinformatiker:</strong> Automatisierte Phänotypanalyse in Forschungsdatensätzen</li><li><strong>Medizinisches Fachpersonal:</strong> Bildungszwecke und Forschungsdokumentation</li></ul><p><strong>Wichtig:</strong> Ergebnisse müssen von qualifizierten medizinischen Fachkräften überprüft werden, bevor sie klinisch angewendet werden. Siehe Haftungsausschluss für vollständige Nutzungsbedingungen.</p>"
+          }
+        }
+      },
+      "technical": {
+        "title": "Technische Details",
+        "questions": {
+          "performance": {
+            "question": "Welche Leistung kann ich erwarten?",
+            "answer": "<p>Unsere Benchmark-Ergebnisse zeigen:</p><ul><li>BioLORD-2023-M: HR{'@'}1=0.3333, HR{'@'}3=0.6667, HR{'@'}5=0.7778</li><li>Jina-v2-base-de: HR{'@'}1=0.2222, HR{'@'}3=0.4444, HR{'@'}5=0.5556</li></ul><p>Die Leistung kann je nach Komplexität und Spezifität des Eingabetextes variieren.</p>"
+          },
+          "similarityScore": {
+            "question": "Was bedeuten die Ähnlichkeitswerte?",
+            "answer": "<p>Phentrieve verwendet Kosinus-Ähnlichkeit, um zu messen, wie genau Ihr klinischer Text mit HPO-Begriffen übereinstimmt. Die Werte reichen von 0,0 (keine Ähnlichkeit) bis 1,0 (perfekte Übereinstimmung).</p><h4>Wertebereich</h4><ul><li><strong>0,90 - 1,00:</strong> Ausgezeichnete Übereinstimmung - sehr relevant</li><li><strong>0,75 - 0,89:</strong> Hohe Übereinstimmung - sehr relevant</li><li><strong>0,60 - 0,74:</strong> Mittlere Übereinstimmung - potenziell relevant</li><li><strong>0,40 - 0,59:</strong> Geringe Übereinstimmung - lose verwandt</li><li><strong>0,00 - 0,39:</strong> Schlechte Übereinstimmung - nicht empfohlen</li></ul><h4>Technische Details</h4><p>Die Werte werden mithilfe der Kosinus-Ähnlichkeit zwischen Einbettungsvektoren berechnet. Ein Wert von 1,0 zeigt identische semantische Bedeutung an, während 0,0 keine Ähnlichkeit anzeigt.</p><p><strong>Hinweis:</strong> Diese Werte repräsentieren semantische Ähnlichkeit im Vektorraum, nicht klinische Gewissheit. Überprüfen Sie die Ergebnisse immer mit klinischer Expertise.</p>"
+          }
+        }
+      }
+    }
+  },
+  "phenopacket": {
+    "sexUnknown": "Unbekannt",
+    "sexFemale": "Weiblich",
+    "sexMale": "Männlich",
+    "sexOther": "Andere"
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "common": {
+    "auto": "Auto-detect",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "reset": "Reset",
+    "close": "Close",
+    "dismiss": "Dismiss",
+    "unknown": "Unknown"
+  },
+  "conversationSettings": {
+    "tooltip": "Conversation Settings",
+    "title": "Conversation Settings",
+    "historyLength": "Maximum History Length",
+    "historyHint": "Lower values improve performance. Higher values keep more history.",
+    "stats": "Current Statistics",
+    "totalQueries": "Total Queries",
+    "totalPhenotypes": "Collected Phenotypes",
+    "storageUsed": "Storage Used",
+    "clearAll": "Clear All",
+    "close": "Close",
+    "confirmClearTitle": "Clear All Data?",
+    "confirmClearMessage": "This will permanently delete all conversation history and collected phenotypes. This action cannot be undone."
+  },
+  "home": {
+    "logoAlt": "Phentrieve Logo - Click to reset",
+    "resetAriaLabel": "Reset conversation",
+    "resetTitle": "Reset Application?",
+    "resetMessage": "This will clear all conversation history and collected phenotypes. Your disclaimer acknowledgment will be preserved.",
+    "resetConfirm": "Reset"
+  },
+  "models": {
+    "biolord": "BioLORD 2023-M"
+  },
+  "app": {
+    "footer": {
+      "homeTooltip": "Go to home",
+      "disclaimer": "Disclaimer",
+      "disclaimerTooltip": "View important disclaimer and usage information",
+      "disclaimerAcknowledgedTooltip": "Acknowledged on {date}",
+      "tutorial": "Tutorial",
+      "tutorialTooltip": "View guided tutorial",
+      "faq": "FAQ",
+      "faqTooltip": "View frequently asked questions",
+      "logs": "Logs",
+      "logsTooltip": "View application logs and debug information",
+      "copyright": "© {year} Phentrieve",
+      "githubTooltip": "View source code on GitHub",
+      "docsTooltip": "View project documentation",
+      "licenseTooltip": "View project license"
+    }
+  },
+  "disclaimerDialog": {
+    "title": "Research Use Disclaimer",
+    "mainHeader": "Phentrieve is intended for research and informational purposes only.",
+    "description": "This tool is designed to map research text to standardized Human Phenotype Ontology (HPO) terms to aid in research and knowledge discovery.",
+    "limitationsTitle": "Important Limitations:",
+    "limitations": {
+      "item1": "Phentrieve is NOT a clinical diagnostic tool and should not replace professional medical advice, diagnosis, or treatment.",
+      "item2": "The AI models and HPO mapping may contain inaccuracies, errors, or limitations.",
+      "item3": "Results require independent review before any downstream use and must not be used for clinical decision-making.",
+      "item4": "The tool does not establish a doctor-patient relationship and is not a substitute for consulting with healthcare providers."
+    },
+    "responsibilityTitle": "User Responsibility:",
+    "responsibilityText": "By using Phentrieve, you acknowledge that you understand these limitations and that you assume full responsibility for how you interpret and use the information provided by this tool.",
+    "acceptButton": "I Understand and Agree"
+  },
+  "queryInterface": {
+    "title": "Phentrieve",
+    "subtitle": "HPO Term Mapping for Research Phenotype Descriptions",
+    "welcomeText": "Phentrieve is an AI-powered research tool that maps phenotype text to standardized Human Phenotype Ontology (HPO) terms for research annotation and knowledge discovery.",
+    "queryModeLabel": "Query Mode",
+    "documentModeLabel": "Document Mode",
+    "modeSwitch": {
+      "autoFullTextNotice": "Switched to Full Text for longer research text"
+    },
+    "inputLabel": "Enter research text description",
+    "examples": {
+      "title": "Examples",
+      "loadExample": "Load example",
+      "example1": "The research note describes short stature, recurrent fractures, and blue sclerae.",
+      "example2": "The research summary mentions facial dysmorphism with hypertelorism, downslanting palpebral fissures, low-set ears, congenital heart defects, and developmental delay."
+    },
+    "formLabel": "Research Subject Metadata (Optional)",
+    "idLabel": "Subject ID",
+    "sexLabel": "Sex",
+    "dobLabel": "Date of Birth",
+    "sexOptions": {
+      "male": "Male",
+      "female": "Female",
+      "other": "Other",
+      "unknown": "Unknown"
+    },
+    "analyzeButton": "Analyze Text",
+    "clearButton": "Clear",
+    "copyButton": "Copy HPO Terms",
+    "exportButton": "Export as Phenopacket",
+    "processingMessage": "Processing...",
+    "noInputError": "Please enter some text to analyze",
+    "copySuccess": "HPO terms copied to clipboard",
+    "exportSuccess": "Phenopacket exported to clipboard",
+    "error": "Error: {message}",
+    "piiReview": {
+      "title": "Possible identifiers detected",
+      "description": "Phentrieve found possible identifiers before submitting this text.",
+      "willRedact": "Will be redacted locally",
+      "needsReview": "Needs review",
+      "overrideNotice": "High-confidence identifiers will be redacted locally before submission. Other possible identifiers may remain if you continue.",
+      "safetyAid": "This is a safety aid and cannot guarantee all PII is detected or that text is de-identified.",
+      "cancel": "Review text",
+      "redact": "Redact in text",
+      "continue": "Continue with local redaction",
+      "categories": {
+        "email": "Email",
+        "phone": "Phone",
+        "url": "URL",
+        "ip_address": "IP address",
+        "date": "Date",
+        "dob": "Date of birth",
+        "medical_record": "Medical record",
+        "accession_id": "Accession ID",
+        "sample_id": "Sample ID",
+        "national_identifier": "National identifier",
+        "address": "Address",
+        "person_name": "Name",
+        "location": "Location",
+        "organization": "Organization"
+      }
+    },
+    "phenotypeCollection": {
+      "title": "HPO Collection",
+      "close": "Close HPO Collection Panel",
+      "count": "{count} phenotype(s) collected",
+      "empty": "No phenotypes collected yet",
+      "instructions": "Click the button next to any HPO term to add it to your collection",
+      "subjectInfoHeader": "Subject Information (Optional)",
+      "subjectId": "Subject ID",
+      "sex": "Sex",
+      "dateOfBirth": "Date of Birth",
+      "exportPhenopacket": "Export as Phenopacket (JSON)",
+      "exportText": "Export as Text",
+      "exportError": "Error exporting Phenopacket. Check console for details.",
+      "clear": "Clear Collection",
+      "assertionToggle": "Toggle Assertion Status",
+      "assertionStatus": {
+        "affirmed": "Affirmed",
+        "present": "Present",
+        "absent": "Absent",
+        "negated": "Negated",
+        "unknown": "Unknown"
+      },
+      "aria": {
+        "openPanel": "Open HPO Collection Panel",
+        "panel": "Phenotype collection",
+        "toggleAssertion": "Toggle assertion status for {label} ({id})",
+        "removeItem": "Remove {label} ({id}) from collection",
+        "subjectId": "Enter subject identifier for Phenopacket",
+        "sex": "Select subject sex for Phenopacket",
+        "dateOfBirth": "Enter subject date of birth for Phenopacket",
+        "exportPhenopacket": "Export collected phenotypes as Phenopacket JSON"
+      }
+    },
+    "advancedOptions": {
+      "title": "Advanced Options",
+      "embeddingModel": "Embedding Model",
+      "similarityThreshold": "Similarity Threshold",
+      "includeDetails": "Include Details",
+      "language": "Language",
+      "processingModeTitle": "Processing Mode",
+      "processingModeLabel": "Processing Mode",
+      "modeAutomatic": "Automatic (by text length)",
+      "modeQuery": "Query Mode (short text)",
+      "modeTextProcess": "Text Processing Mode (document)",
+      "textProcessingTitle": "Text Processing Settings",
+      "extractionBackend": "Extraction Backend",
+      "standardExtraction": "Standard extraction",
+      "llmExtraction": "LLM extraction",
+      "llmModel": "LLM Model",
+      "llmMode": "LLM Mode",
+      "llmModes": {
+        "twoPhase": "Two-phase extraction"
+      },
+      "llmDisclosure": "LLM extraction may process submitted text with an external AI provider configured by the service operator. Use research text only; do not submit directly identifying information.",
+      "chunkingStrategy": "Chunking Strategy",
+      "windowSize": "Window Size (tokens)",
+      "stepSize": "Step Size",
+      "chunkThreshold": "Chunk Retrieval Threshold",
+      "aggConfidence": "Aggregated Term Confidence",
+      "detectAssertions": "Detect Assertions",
+      "splitThreshold": "Split Threshold",
+      "minSegmentLength": "Min Segment Length",
+      "numResultsPerChunk": "Results Per Chunk",
+      "topTermPerChunk": "Keep only top HPO term per chunk",
+      "strategies": {
+        "sliding_window_punct_cleaned": "Sliding Window + Punctuation + Cleaner",
+        "sliding_window_punct_conj_cleaned": "Sliding Window + Punctuation + Conjunctions + Cleaner"
+      }
+    },
+    "tooltips": {
+      "advancedOptions": "Configure advanced search settings",
+      "phenotypeCollection": "View and manage collected phenotypes",
+      "embeddingModel": "Select the AI model used for embedding text",
+      "similarityThreshold": "Set the minimum similarity score required for results",
+      "includeDetails": "Include HPO term definitions and synonyms in search results (limits to 20 results for performance)",
+      "language": "Select language for query processing and assertion detection",
+      "subjectId": "Enter an identifier for the subject/patient",
+      "sex": "Select the subject's biological sex",
+      "dateOfBirth": "Enter the subject's date of birth"
+    },
+    "accessibility": {
+      "textProcessInputLabel": "Clinical document input for text processing",
+      "textProcessInputDescription": "Enter longer research phenotype text for document processing.",
+      "queryInputLabel": "Clinical text input field",
+      "queryInputDescription": "Enter research phenotype text to search for HPO terms.",
+      "processingInProgress": "Processing in progress.",
+      "searchInProgress": "Search in progress.",
+      "openAdvancedOptions": "Open advanced options",
+      "closeAdvancedOptions": "Close advanced options",
+      "searchButton": "Search HPO terms",
+      "userInput": "User input",
+      "response": "Phentrieve response",
+      "advancedOptionsRegion": "Advanced search options",
+      "selectEmbeddingModel": "Select embedding model",
+      "embeddingModelDescription": "Choose the model to use for text embedding. Currently selected: {selectedModel}",
+      "similarityThresholdSlider": "Similarity threshold slider",
+      "similarityThresholdDescription": "Adjust minimum similarity threshold. Current value: {similarityThreshold}",
+      "selectQueryLanguage": "Select query language",
+      "queryLanguageDescription": "Choose the language for query processing. Currently selected: {selectedLanguage}",
+      "includeDetailsSwitch": "Include HPO term definitions and synonyms"
+    }
+  },
+  "annotatedDocumentPane": {
+    "actions": {
+      "inspect": "Inspect",
+      "addToCase": "Add to case",
+      "changeTerm": "Change term",
+      "removeAnnotation": "Remove annotation"
+    }
+  },
+  "resultsDisplay": {
+    "title": "Extracted HPO Terms",
+    "termCountLabel": "{count} terms found",
+    "noResultsMessage": "No HPO terms identified. Try a different text or check your input.",
+    "termIdHeader": "HPO ID",
+    "termNameHeader": "Term Name",
+    "confidenceHeader": "Confidence",
+    "actionsHeader": "Actions",
+    "removeTermTooltip": "Remove this term",
+    "confidenceTooltip": "Confidence score: {score}",
+    "viewTermLink": "View on HPO website",
+    "similarityLabel": "Similarity Score",
+    "confidenceLabel": "Confidence Score",
+    "modelLabel": "Model",
+    "languageLabel": "Language",
+    "assertionLabel": "Assertion",
+    "noTermsFound": "No matching HPO terms found for your query. Try a different search or adjust the similarity threshold.",
+    "affirmed": "Affirmed",
+    "negated": "Negated",
+    "unknown": "Unknown",
+    "cosineSimilarity": "Cosine Similarity",
+    "rangeExplanation": "{min} (no similarity) to {max} (perfect match)",
+    "noMatch": "No Match",
+    "perfectMatch": "Perfect Match",
+    "scoreNote": "Represents semantic similarity in vector space",
+    "quality": {
+      "excellent": "Excellent Match",
+      "high": "High Match",
+      "moderate": "Moderate Match",
+      "low": "Low Match",
+      "poor": "Poor Match"
+    },
+    "addToCollectionTooltip": "Add HPO term {id} to your collection",
+    "alreadyInCollectionTooltip": "HPO term {id} is already in your collection",
+    "addToCollectionAriaLabel": "Add {label} ({id}) to collection",
+    "alreadyInCollectionAriaLabel": "{label} ({id}) is already in collection",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "definitionLabel": "Definition",
+    "synonymsLabel": "Synonyms",
+    "defaultError": "An error occurred while processing your request.",
+    "confidenceScoreTooltip": "Confidence score: {score}",
+    "sourceChunksTooltip": "Found in {count} text chunks",
+    "maxScoreTooltip": "Highest confidence: {score}",
+    "topEvidenceTooltip": "Best evidence in chunk #{id}",
+    "textProcess": {
+      "title": "Processed Text Analysis",
+      "chunksTitle": "Processed Chunks & Per-Chunk HPO Terms",
+      "aggregatedTitle": "Aggregated Document Phenotypes",
+      "chunksLabel": "Chunks",
+      "strategyLabel": "Strategy",
+      "chunkLabel": "Chunk",
+      "chunkHPOTerms": "HPO Terms Identified in this Chunk:",
+      "noChunkHPOTerms": "No HPO terms were identified for this chunk.",
+      "hpoInChunkTitle": "HPO Terms found in this Chunk:",
+      "noChunkHPOTermsMatched": "No HPO terms met the retrieval threshold for this specific chunk.",
+      "avgConfidenceTooltip": "Average confidence score from all evidence chunks",
+      "maxScoreTooltip": "Max Score from one Chunk",
+      "evidenceFromChunksShort": "Chunks:",
+      "hitsText": "hits",
+      "evidenceCountTooltip": "Number of chunks providing evidence",
+      "evidenceTooltip": "Source chunks. Click to see top evidence chunk.",
+      "confidenceTooltip": "Average confidence score from all evidence chunks",
+      "sourceChunks": "Source chunks",
+      "topEvidence": "Top evidence",
+      "llmLimitedNotice": "Limited production demo: {quotaLimit} LLM analyses per day.",
+      "noChunksProcessed": "No text chunks were processed.",
+      "noAggregatedTerms": "No aggregated HPO terms found.",
+      "strategyUnknown": "Unknown strategy",
+      "assertionDetail": "Assertion Method:",
+      "finalStatus": "Final Status:"
+    }
+  },
+  "errors": {
+    "api": {
+      "unknown": "An unexpected error occurred. Please try again.",
+      "network": "Could not connect to the server. Please check your internet connection and try again.",
+      "clientSide": "An error occurred while {context}.",
+      "badRequest": "Your request was invalid. Please check the input and try again. (Status: {status})",
+      "badRequestModel": "The model specified in your request is invalid or not supported. (Status: {status})",
+      "unauthorized": "You are not authorized to perform this action. (Status: {status})",
+      "forbidden": "You do not have permission to access this resource. (Status: {status})",
+      "notFound": "The requested resource could not be found. (Status: {status})",
+      "notFoundModel": "The requested model could not be found on the server. (Status: {status})",
+      "serverError": "A server error occurred. Please try again later. (Status: {status})",
+      "serviceUnavailable": "The service is temporarily unavailable. Please try again later. (Status: {status})",
+      "llmQuotaExceeded": "LLM full-text limit reached for today."
+    }
+  },
+  "logViewer": {
+    "title": "Application Logs",
+    "clearLogsButton": "Clear Logs",
+    "closeButton": "Close",
+    "emptyLogsMessage": "No logs to display",
+    "searchPlaceholder": "Search logs",
+    "logLevels": "Log Levels",
+    "timestamp": "Timestamp",
+    "level": "Level",
+    "message": "Message",
+    "details": "Details",
+    "stats": {
+      "received": "Received",
+      "dropped": "Dropped",
+      "memory": "Memory"
+    },
+    "config": {
+      "title": "Logging Configuration",
+      "description": "Set the maximum number of log entries to keep in memory. Older logs are automatically rotated (FIFO).",
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "languageSwitcher": {
+    "label": "Language"
+  },
+  "tutorial": {
+    "step1": {
+      "title": "Welcome to Phentrieve",
+      "content": "This is your starting point for mapping research phenotype text to HPO terms. Let's take a quick tour of the main features!"
+    },
+    "step2": {
+      "title": "Enter Clinical Text",
+      "content": "Type or paste your research description here. You can describe phenotypes or research observations you want to map to HPO terms."
+    },
+    "step3": {
+      "title": "Search for HPO Terms",
+      "content": "Click this button to start the AI-powered analysis. Phentrieve will process your text and find the most relevant HPO terms."
+    },
+    "step4": {
+      "title": "Review Results",
+      "content": "Your search results will appear here, ranked by relevance. Each result shows the HPO term, its definition, and confidence score."
+    },
+    "step5": {
+      "title": "Advanced Options",
+      "content": "Expand this section to access advanced search parameters like model selection and result limits."
+    },
+    "step6": {
+      "title": "Collect Terms",
+      "content": "Add interesting HPO terms to your collection by clicking the 'Add to Collection' button. You can review and export them later."
+    },
+    "step7": {
+      "title": "Your Collection",
+      "content": "View, manage, and export your collected HPO terms here. You can export as text or structured Phenopacket JSON format."
+    },
+    "step8": {
+      "title": "Help & Resources",
+      "content": "Access documentation, FAQs, and additional resources using the footer links. You can also view logs for debugging purposes."
+    },
+    "navigation": {
+      "next": "Next",
+      "previous": "Previous",
+      "skip": "Skip Tour",
+      "finish": "Finish Tour"
+    },
+    "tooltips": {
+      "startTour": "Start guided tour",
+      "restartTour": "Restart tour"
+    }
+  },
+  "faq": {
+    "backToHome": "Back to Home",
+    "pageTitle": "Frequently Asked Questions",
+    "searchPlaceholder": "Search through {count} questions",
+    "categories": {
+      "general": {
+        "title": "General Information",
+        "questions": {
+          "whatIsPhentrieve": {
+            "question": "What is Phentrieve?",
+            "answer": "<p>Phentrieve is an advanced AI-powered research tool that maps phenotype descriptions to standardized Human Phenotype Ontology (HPO) terms. It supports phenotype annotation for research, education, benchmarking, and knowledge discovery.</p><p>Key features include:</p><ul><li>Mapping research text to HPO terms</li><li>Semantic retrieval with state-of-the-art AI models</li><li>Support for multiple languages</li><li>User-friendly interface</li></ul>"
+          },
+          "howItWorks": {
+            "question": "How does Phentrieve work?",
+            "answer": "<p>Phentrieve uses a sophisticated pipeline of AI models and algorithms to process research phenotype text:</p><ol><li><strong>Text Analysis:</strong> The system analyzes the input text using specialized biomedical language models</li><li><strong>Term Matching:</strong> It identifies potential HPO terms using semantic search and context-aware matching</li><li><strong>Ranking:</strong> The matches are ranked by relevance</li><li><strong>Results:</strong> The most relevant HPO terms are presented to the user</li></ol><p>This process ensures high-quality matches while maintaining efficiency.</p>"
+          },
+          "whoCanUse": {
+            "question": "Who can use Phentrieve?",
+            "answer": "<p><strong>Phentrieve is for research and informational purposes only.</strong> It is NOT a clinical diagnostic tool.</p><p>Designed for:</p><ul><li><strong>Researchers:</strong> Standardizing phenotype descriptions in research studies</li><li><strong>Bioinformaticians:</strong> Automated phenotype analysis in research datasets</li><li><strong>Educators and students:</strong> Learning about HPO-based phenotype annotation</li><li><strong>Curators:</strong> Literature review and research documentation</li></ul><p><strong>Important:</strong> Results must not be used for diagnosis, treatment, triage, or other clinical decision-making.</p>"
+          }
+        }
+      },
+      "technical": {
+        "title": "Technical Details",
+        "questions": {
+          "performance": {
+            "question": "What performance can I expect?",
+            "answer": "<p>Our benchmark results show:</p><ul><li>BioLORD-2023-M: HR{'@'}1=0.3333, HR{'@'}3=0.6667, HR{'@'}5=0.7778</li><li>Jina-v2-base-de: HR{'@'}1=0.2222, HR{'@'}3=0.4444, HR{'@'}5=0.5556</li></ul><p>Performance may vary based on the complexity and specificity of the input text.</p>"
+          },
+          "similarityScore": {
+            "question": "What do the similarity scores mean?",
+            "answer": "<p>Phentrieve uses cosine similarity to measure how closely your research phenotype text matches HPO terms. Scores range from 0.0 (no similarity) to 1.0 (perfect match).</p><h4>Score Ranges</h4><ul><li><strong>0.90 - 1.00:</strong> Excellent match - highly relevant</li><li><strong>0.75 - 0.89:</strong> High match - very relevant</li><li><strong>0.60 - 0.74:</strong> Moderate match - potentially relevant</li><li><strong>0.40 - 0.59:</strong> Low match - loosely related</li><li><strong>0.00 - 0.39:</strong> Poor match - not recommended</li></ul><h4>Technical Details</h4><p>Scores are calculated using cosine similarity between embedding vectors. A score of 1.0 indicates identical semantic meaning, while 0.0 indicates no similarity.</p><p><strong>Note:</strong> These scores represent semantic similarity in vector space, not clinical certainty.</p>"
+          }
+        }
+      }
+    }
+  },
+  "phenopacket": {
+    "sexUnknown": "Unknown",
+    "sexFemale": "Female",
+    "sexMale": "Male",
+    "sexOther": "Other"
+  }
+}

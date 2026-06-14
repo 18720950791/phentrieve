@@ -1,0 +1,83 @@
+# Phentrieve API Configuration
+# FastAPI backend configuration for the Phentrieve HPO term mapping service
+
+# =============================================================================
+# SERVER SETTINGS
+# =============================================================================
+
+server:
+  # Port to run the API server on
+  port: 8734
+
+  # Host to bind to (0.0.0.0 for all interfaces, 127.0.0.1 for localhost only)
+  host: "0.0.0.0"
+
+  # Enable hot reload during development (auto-restart on code changes)
+  reload: true
+
+  # Number of worker processes (set to 1 for development, increase for production)
+  workers: 1
+
+# =============================================================================
+# LOGGING CONFIGURATION
+# =============================================================================
+
+logging:
+  # Logging level: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: "INFO"
+
+# =============================================================================
+# MODEL LOADING SETTINGS
+# =============================================================================
+
+model_loading:
+  # Timeout for loading SBERT embedding models (in seconds)
+  # Large models can take significant time to download and initialize
+  sbert_timeout: 60
+
+# =============================================================================
+# CORS (Cross-Origin Resource Sharing) SETTINGS
+# =============================================================================
+
+cors:
+  # List of allowed origins for CORS (frontend URLs)
+  allowed_origins:
+    - "http://localhost:5734"  # Frontend development server
+    - "http://localhost:8734"  # API docs/swagger UI
+
+  # Allow cookies and authentication headers
+  allow_credentials: true
+
+  # Allowed HTTP methods
+  allow_methods: ["*"]
+
+  # Allowed HTTP headers
+  allow_headers: ["*"]
+
+  # Clients may send X-Phentrieve-Allow-Standard-Fallback to opt into
+  # standard-backend fallback when an LLM request is quota exhausted.
+
+# =============================================================================
+# DATA PATH CONFIGURATION
+# =============================================================================
+
+data:
+  # Root directory for phentrieve data (relative to api/ directory)
+  # This should point to the project's data directory containing:
+  # - hpo_data.db (HPO SQLite database)
+  # - indexes/ (ChromaDB vector indexes)
+  # - hf_cache/ (Hugging Face model cache)
+  root_dir: "../data"
+
+# =============================================================================
+# ENVIRONMENT CONTROLS
+# =============================================================================
+
+# Reference only: these environment variables are documented here for local setup,
+# but api/config.py resolves them from real environment variables rather than from
+# this YAML block.
+environment:
+  PHENTRIEVE_ENV: "development"
+  PHENTRIEVE_TRUSTED_PROXY_CIDRS: ""
+  PHENTRIEVE_LLM_DAILY_LIMIT: 5
+  PHENTRIEVE_LLM_QUOTA_DB_PATH: "../data/app/llm_quota.db"
