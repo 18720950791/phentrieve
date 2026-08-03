@@ -69,7 +69,7 @@ api = [
 # Streamable HTTP only, built on the standalone FastMCP v3 framework
 # (matches the maintainer's *-link MCP server family).
 mcp = [
-    "mcp[cli]>=1.27.0,<2.0.0",
+    "mcp[cli]>=1.27.0,<3.0.0",
     "fastmcp>=3.2.0,<4.0.0",
     "fastapi>=0.115.0",
     "uvicorn[standard]>=0.32.0",
