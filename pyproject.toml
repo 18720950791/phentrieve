@@ -70,7 +70,7 @@ api = [
 # (matches the maintainer's *-link MCP server family).
 mcp = [
     "mcp[cli]>=1.27.0,<2.0.0",
-    "fastmcp>=3.2.0,<4.0.0",
+    "fastmcp>=3.2.0,<5.0.0",
     "fastapi>=0.115.0",
     "uvicorn[standard]>=0.32.0",
     "python-dotenv>=1.0.0",
